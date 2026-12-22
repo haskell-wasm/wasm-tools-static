@@ -5,7 +5,7 @@ Static builds of `wasm-tools`, `wasmtime-cli`, `wizer` for
 
 - `wasm-component-ld`: `v0.5.31`
 - `wasm-tools`: `v1.264.0`
-- `wasmi_cli`: `v2.0.5`
-- `wasmtime-cli`: `v51.0.1`
-- `wit-bindgen-cli`: `v0.64.0`
+- `wasmi_cli`: `v2.0.6`
+- `wasmtime-cli`: `v52.0.0`
+- `wit-bindgen-cli`: `v0.64.1`
 - `wizer`: `v10.0.0`
